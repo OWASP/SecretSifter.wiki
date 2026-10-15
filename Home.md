@@ -4,8 +4,6 @@
 
 SecretSifter is an OWASP Incubator project that finds credentials exposed in what web applications actually deliver to the browser: JavaScript bundles, configuration responses, API responses, HTML and request headers.
 
-![SecretSifter findings in Burp Suite](images/01_dashboard_issues.png)
-
 ## What problem does it solve?
 
 Most secret scanners look at source code: a Git repository, a CI pipeline, a container image. A credential can be absent from the repository and still reach every visitor's browser, because it was injected at build time, delivered by runtime configuration, or bundled by a front-end toolchain.
@@ -24,6 +22,8 @@ SecretSifter scans the other side: the content a client actually receives. It co
 This wiki documents the two Burp editions in detail, because their source is in this repository. The browser extension and desktop app are free releases; publishing their source under MIT is on the project roadmap.
 
 ## Key features (Burp editions)
+
+![SecretSifter findings in Burp Suite](images/01_dashboard_issues.png)
 
 - Passive scanning of responses as they pass through Burp
 - Bulk Scan of URL lists, HAR files and the site map
