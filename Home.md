@@ -1,5 +1,7 @@
 # OWASP SecretSifter
 
+![OWASP SecretSifter](https://raw.githubusercontent.com/OWASP/SecretSifter/main/assets/secretsifter-hero.gif)
+
 SecretSifter is an OWASP Incubator project that finds credentials exposed in what web applications actually deliver to the browser: JavaScript bundles, configuration responses, API responses, HTML and request headers.
 
 ![SecretSifter findings in Burp Suite](images/01_dashboard_issues.png)
