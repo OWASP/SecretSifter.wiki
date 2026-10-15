@@ -59,5 +59,3 @@ If you find a vulnerability in SecretSifter itself, email the project leader at 
 ## Project leaders
 
 - Hemanth Gorijala ([hemanth.gorijala@owasp.org](mailto:hemanth.gorijala@owasp.org))
-
-The project is looking for a co-leader. If you're interested, open an issue or send an email.
